@@ -1,2 +1,5 @@
-﻿// See https://aka.ms/new-console-template for more information
-Console.WriteLine("Hello, World!");
+﻿KodePos infoKodePos = new KodePos();
+
+// Memanggil method untuk mengecek beberapa kelurahan
+Console.WriteLine("Kode Pos Batununggal: " + infoKodePos.getKodePos("Batununggal"));
+Console.WriteLine("Kode Pos Wates: " + infoKodePos.getKodePos("Wates"));
